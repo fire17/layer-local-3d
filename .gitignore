@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+dist/
+pages/
+data/
+*.sqlite*
+*.db
+*.log
+.env*
+.impeccable/review/
+.impeccable/surfaces/
+.impeccable/*.log

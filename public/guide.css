@@ -1,0 +1,205 @@
+main {
+  width: min(1020px, 92%);
+  margin: auto;
+  padding: 20px 0 70px;
+}
+.bar,
+nav,
+.flowline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.bar {
+  margin-bottom: 16px;
+}
+header {
+  border-radius: 24px;
+  background: #00759e url(./art/hero.webp) left center / auto 100% no-repeat;
+  box-shadow: inset -400px 0 100px -40px #006687;
+  color: white;
+  padding: 40px 4%;
+  min-height: 222px;
+}
+header h1 {
+  max-width: 53%;
+  font-size: 2.6rem;
+}
+header p {
+  color: white;
+  max-width: 52%;
+  font-size: 1.17rem;
+}
+nav {
+  padding: 18px 0;
+}
+section {
+  border-bottom: 1px solid #dce3e6;
+  padding-bottom: 32px;
+  scroll-margin: 20px;
+}
+h3 {
+  margin-top: 23px;
+}
+p,
+li {
+  font-size: 1.08rem;
+  color: #36414a;
+  line-height: 1.7;
+}
+li {
+  margin-bottom: 13px;
+}
+p {
+  margin-top: 10px;
+}
+a {
+  display: inline;
+  text-decoration: underline;
+}
+h2 {
+  margin-bottom: 14px;
+}
+.notice,
+.results {
+  padding: 20px;
+  background: #eaf7fc;
+  border-radius: 15px;
+  color: #064c65;
+}
+.notice {
+  margin-top: 20px;
+}
+.columns,
+.experiment,
+.inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+.experiment {
+  margin: 24px 0;
+  grid-template-columns: 1.35fr 1fr;
+}
+.inputs {
+  gap: 14px;
+}
+.results p {
+  color: inherit;
+}
+.results output {
+  display: block;
+  font-size: 2.6rem;
+  font-weight: 850;
+  direction: ltr;
+  text-align: right;
+}
+.results hr {
+  border: none;
+  border-top: 1px solid #b6d6e2;
+}
+.muted {
+  font-size: 0.94rem;
+}
+.flowline {
+  margin: 23px 0;
+  background: #1c2934;
+  padding: 17px 22px;
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+}
+.flowline i {
+  color: #80d5fa;
+}
+.table {
+  overflow: auto;
+}
+table {
+  border-collapse: collapse;
+  text-align: start;
+  min-width: 630px;
+}
+th,
+td {
+  border-bottom: 1px solid #dde2e6;
+  text-align: right;
+  vertical-align: top;
+  padding: 15px 8px;
+  line-height: 1.55;
+}
+th,
+td:first-child {
+  white-space: nowrap;
+  font-weight: 800;
+}
+th {
+  color: #00658e;
+}
+@media (max-width: 750px) {
+  .columns,
+  .experiment {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  header {
+    background-position: -15px bottom;
+    background-size: auto 50%;
+    background-color: #00aade;
+    padding: 22px 19px 155px;
+    box-shadow: none;
+    background-image:
+      linear-gradient(to bottom, #006e97 0 45%, transparent 65%),
+      url(./art/hero.webp);
+    background-size:
+      100% 100%,
+      auto 54%;
+    background-position:
+      center,
+      left bottom;
+  }
+  header p,
+  header h1 {
+    max-width: 100%;
+  }
+  header h1 {
+    font-size: 2rem;
+  }
+  .flowline {
+    display: block;
+    line-height: 2;
+  }
+  .flowline i {
+    margin: 0 8px;
+  }
+}
+@media print {
+  header {
+    background: white;
+    box-shadow: none;
+  }
+  header,
+  header p {
+    color: black;
+  }
+  header h1,
+  header p {
+    max-width: none;
+  }
+  nav,
+  .bar {
+    display: none;
+  }
+  section {
+    break-before: page;
+  }
+  .table {
+    overflow: visible;
+  }
+  tr,
+  .experiment {
+    break-inside: avoid;
+  }
+}
