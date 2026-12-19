@@ -203,3 +203,14 @@ th {
     break-inside: avoid;
   }
 }
+nav + section {
+  margin-top: 22px;
+}
+@media (max-width: 750px) {
+  header {
+    padding-bottom: 182px;
+    background-size:
+      100% 100%,
+      auto 48%;
+  }
+}

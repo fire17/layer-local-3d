@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T17:35:11Z",
+  "title": "Design System: Layer",
+  "extensions": {
+    "colorMeta": {
+      "wolt": {
+        "role": "primary",
+        "displayName": "Wolt cyan",
+        "tonalRamp": [
+          "oklch(15.00% 0.14117 236.38)",
+          "oklch(26.43% 0.14117 236.38)",
+          "oklch(37.86% 0.14117 236.38)",
+          "oklch(49.29% 0.14117 236.38)",
+          "oklch(60.71% 0.14117 236.38)",
+          "oklch(72.14% 0.14117 236.38)",
+          "oklch(83.57% 0.14117 236.38)",
+          "oklch(95.00% 0.14117 236.38)"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Link blue",
+        "tonalRamp": [
+          "oklch(15.00% 0.11856 235.62)",
+          "oklch(26.43% 0.11856 235.62)",
+          "oklch(37.86% 0.11856 235.62)",
+          "oklch(49.29% 0.11856 235.62)",
+          "oklch(60.71% 0.11856 235.62)",
+          "oklch(72.14% 0.11856 235.62)",
+          "oklch(83.57% 0.11856 235.62)",
+          "oklch(95.00% 0.11856 235.62)"
+        ]
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "Action blue",
+        "tonalRamp": [
+          "oklch(15.00% 0.11423 234.75)",
+          "oklch(26.43% 0.11423 234.75)",
+          "oklch(37.86% 0.11423 234.75)",
+          "oklch(49.29% 0.11423 234.75)",
+          "oklch(60.71% 0.11423 234.75)",
+          "oklch(72.14% 0.11423 234.75)",
+          "oklch(83.57% 0.11423 234.75)",
+          "oklch(95.00% 0.11423 234.75)"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Action hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.10924 235.44)",
+          "oklch(26.43% 0.10924 235.44)",
+          "oklch(37.86% 0.10924 235.44)",
+          "oklch(49.29% 0.10924 235.44)",
+          "oklch(60.71% 0.10924 235.44)",
+          "oklch(72.14% 0.10924 235.44)",
+          "oklch(83.57% 0.10924 235.44)",
+          "oklch(95.00% 0.10924 235.44)"
+        ]
+      },
+      "soft": {
+        "role": "primary",
+        "displayName": "Soft blue",
+        "tonalRamp": [
+          "oklch(15.00% 0.01687 225.19)",
+          "oklch(26.43% 0.01687 225.19)",
+          "oklch(37.86% 0.01687 225.19)",
+          "oklch(49.29% 0.01687 225.19)",
+          "oklch(60.71% 0.01687 225.19)",
+          "oklch(72.14% 0.01687 225.19)",
+          "oklch(83.57% 0.01687 225.19)",
+          "oklch(95.00% 0.01687 225.19)"
+        ]
+      },
+      "soft-ink": {
+        "role": "primary",
+        "displayName": "Blue label",
+        "tonalRamp": [
+          "oklch(15.00% 0.10859 235.88)",
+          "oklch(26.43% 0.10859 235.88)",
+          "oklch(37.86% 0.10859 235.88)",
+          "oklch(49.29% 0.10859 235.88)",
+          "oklch(60.71% 0.10859 235.88)",
+          "oklch(72.14% 0.10859 235.88)",
+          "oklch(83.57% 0.10859 235.88)",
+          "oklch(95.00% 0.10859 235.88)"
+        ]
+      },
+      "soft-hover": {
+        "role": "primary",
+        "displayName": "Secondary hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.02959 223.76)",
+          "oklch(26.43% 0.02959 223.76)",
+          "oklch(37.86% 0.02959 223.76)",
+          "oklch(49.29% 0.02959 223.76)",
+          "oklch(60.71% 0.02959 223.76)",
+          "oklch(72.14% 0.02959 223.76)",
+          "oklch(83.57% 0.02959 223.76)",
+          "oklch(95.00% 0.02959 223.76)"
+        ]
+      },
+      "info-ink": {
+        "role": "primary",
+        "displayName": "Information text",
+        "tonalRamp": [
+          "oklch(15.00% 0.07135 230.42)",
+          "oklch(26.43% 0.07135 230.42)",
+          "oklch(37.86% 0.07135 230.42)",
+          "oklch(49.29% 0.07135 230.42)",
+          "oklch(60.71% 0.07135 230.42)",
+          "oklch(72.14% 0.07135 230.42)",
+          "oklch(83.57% 0.07135 230.42)",
+          "oklch(95.00% 0.07135 230.42)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Keyboard focus",
+        "tonalRamp": [
+          "oklch(15.00% 0.12206 239.35)",
+          "oklch(26.43% 0.12206 239.35)",
+          "oklch(37.86% 0.12206 239.35)",
+          "oklch(49.29% 0.12206 239.35)",
+          "oklch(60.71% 0.12206 239.35)",
+          "oklch(72.14% 0.12206 239.35)",
+          "oklch(83.57% 0.12206 239.35)",
+          "oklch(95.00% 0.12206 239.35)"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "Sky",
+        "tonalRamp": [
+          "oklch(15.00% 0.02004 229.03)",
+          "oklch(26.43% 0.02004 229.03)",
+          "oklch(37.86% 0.02004 229.03)",
+          "oklch(49.29% 0.02004 229.03)",
+          "oklch(60.71% 0.02004 229.03)",
+          "oklch(72.14% 0.02004 229.03)",
+          "oklch(83.57% 0.02004 229.03)",
+          "oklch(95.00% 0.02004 229.03)"
+        ]
+      },
+      "lavender": {
+        "role": "secondary",
+        "displayName": "Lavender",
+        "tonalRamp": [
+          "oklch(15.00% 0.02607 300.28)",
+          "oklch(26.43% 0.02607 300.28)",
+          "oklch(37.86% 0.02607 300.28)",
+          "oklch(49.29% 0.02607 300.28)",
+          "oklch(60.71% 0.02607 300.28)",
+          "oklch(72.14% 0.02607 300.28)",
+          "oklch(83.57% 0.02607 300.28)",
+          "oklch(95.00% 0.02607 300.28)"
+        ]
+      },
+      "cream": {
+        "role": "secondary",
+        "displayName": "Cream",
+        "tonalRamp": [
+          "oklch(15.00% 0.03282 83.71)",
+          "oklch(26.43% 0.03282 83.71)",
+          "oklch(37.86% 0.03282 83.71)",
+          "oklch(49.29% 0.03282 83.71)",
+          "oklch(60.71% 0.03282 83.71)",
+          "oklch(72.14% 0.03282 83.71)",
+          "oklch(83.57% 0.03282 83.71)",
+          "oklch(95.00% 0.03282 83.71)"
+        ]
+      },
+      "warning": {
+        "role": "secondary",
+        "displayName": "Warning background",
+        "tonalRamp": [
+          "oklch(15.00% 0.02368 73.61)",
+          "oklch(26.43% 0.02368 73.61)",
+          "oklch(37.86% 0.02368 73.61)",
+          "oklch(49.29% 0.02368 73.61)",
+          "oklch(60.71% 0.02368 73.61)",
+          "oklch(72.14% 0.02368 73.61)",
+          "oklch(83.57% 0.02368 73.61)",
+          "oklch(95.00% 0.02368 73.61)"
+        ]
+      },
+      "warning-ink": {
+        "role": "secondary",
+        "displayName": "Warning text",
+        "tonalRamp": [
+          "oklch(15.00% 0.11069 50.16)",
+          "oklch(26.43% 0.11069 50.16)",
+          "oklch(37.86% 0.11069 50.16)",
+          "oklch(49.29% 0.11069 50.16)",
+          "oklch(60.71% 0.11069 50.16)",
+          "oklch(72.14% 0.11069 50.16)",
+          "oklch(83.57% 0.11069 50.16)",
+          "oklch(95.00% 0.11069 50.16)"
+        ]
+      },
+      "danger": {
+        "role": "secondary",
+        "displayName": "Problem action",
+        "tonalRamp": [
+          "oklch(15.00% 0.16258 19.54)",
+          "oklch(26.43% 0.16258 19.54)",
+          "oklch(37.86% 0.16258 19.54)",
+          "oklch(49.29% 0.16258 19.54)",
+          "oklch(60.71% 0.16258 19.54)",
+          "oklch(72.14% 0.16258 19.54)",
+          "oklch(83.57% 0.16258 19.54)",
+          "oklch(95.00% 0.16258 19.54)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "White canvas",
+        "tonalRamp": [
+          "oklch(15.00% 0.00000 0.00)",
+          "oklch(26.43% 0.00000 0.00)",
+          "oklch(37.86% 0.00000 0.00)",
+          "oklch(49.29% 0.00000 0.00)",
+          "oklch(60.71% 0.00000 0.00)",
+          "oklch(72.14% 0.00000 0.00)",
+          "oklch(83.57% 0.00000 0.00)",
+          "oklch(95.00% 0.00000 0.00)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.00768 274.64)",
+          "oklch(26.43% 0.00768 274.64)",
+          "oklch(37.86% 0.00768 274.64)",
+          "oklch(49.29% 0.00768 274.64)",
+          "oklch(60.71% 0.00768 274.64)",
+          "oklch(72.14% 0.00768 274.64)",
+          "oklch(83.57% 0.00768 274.64)",
+          "oklch(95.00% 0.00768 274.64)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted gray",
+        "tonalRamp": [
+          "oklch(15.00% 0.01563 251.70)",
+          "oklch(26.43% 0.01563 251.70)",
+          "oklch(37.86% 0.01563 251.70)",
+          "oklch(49.29% 0.01563 251.70)",
+          "oklch(60.71% 0.01563 251.70)",
+          "oklch(72.14% 0.01563 251.70)",
+          "oklch(83.57% 0.01563 251.70)",
+          "oklch(95.00% 0.01563 251.70)"
+        ]
+      },
+      "gray": {
+        "role": "neutral",
+        "displayName": "Utility gray",
+        "tonalRamp": [
+          "oklch(15.00% 0.00253 228.78)",
+          "oklch(26.43% 0.00253 228.78)",
+          "oklch(37.86% 0.00253 228.78)",
+          "oklch(49.29% 0.00253 228.78)",
+          "oklch(60.71% 0.00253 228.78)",
+          "oklch(72.14% 0.00253 228.78)",
+          "oklch(83.57% 0.00253 228.78)",
+          "oklch(95.00% 0.00253 228.78)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Divider",
+        "tonalRamp": [
+          "oklch(15.00% 0.00519 247.88)",
+          "oklch(26.43% 0.00519 247.88)",
+          "oklch(37.86% 0.00519 247.88)",
+          "oklch(49.29% 0.00519 247.88)",
+          "oklch(60.71% 0.00519 247.88)",
+          "oklch(72.14% 0.00519 247.88)",
+          "oklch(83.57% 0.00519 247.88)",
+          "oklch(95.00% 0.00519 247.88)"
+        ]
+      },
+      "field-line": {
+        "role": "neutral",
+        "displayName": "Field border",
+        "tonalRamp": [
+          "oklch(15.00% 0.00861 236.58)",
+          "oklch(26.43% 0.00861 236.58)",
+          "oklch(37.86% 0.00861 236.58)",
+          "oklch(49.29% 0.00861 236.58)",
+          "oklch(60.71% 0.00861 236.58)",
+          "oklch(72.14% 0.00861 236.58)",
+          "oklch(83.57% 0.00861 236.58)",
+          "oklch(95.00% 0.00861 236.58)"
+        ]
+      },
+      "search": {
+        "role": "neutral",
+        "displayName": "Search fill",
+        "tonalRamp": [
+          "oklch(15.00% 0.00288 264.54)",
+          "oklch(26.43% 0.00288 264.54)",
+          "oklch(37.86% 0.00288 264.54)",
+          "oklch(49.29% 0.00288 264.54)",
+          "oklch(60.71% 0.00288 264.54)",
+          "oklch(72.14% 0.00288 264.54)",
+          "oklch(83.57% 0.00288 264.54)",
+          "oklch(95.00% 0.00288 264.54)"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder",
+        "tonalRamp": [
+          "oklch(15.00% 0.01470 244.43)",
+          "oklch(26.43% 0.01470 244.43)",
+          "oklch(37.86% 0.01470 244.43)",
+          "oklch(49.29% 0.01470 244.43)",
+          "oklch(60.71% 0.01470 244.43)",
+          "oklch(72.14% 0.01470 244.43)",
+          "oklch(83.57% 0.01470 244.43)",
+          "oklch(95.00% 0.01470 244.43)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "White Hebrew heading over product imagery."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Order desk and page headings."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Store sections and grouped order details."
+      },
+      "dialog": {
+        "displayName": "Dialog",
+        "purpose": "Sheet and modal titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Model names and detail headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs and supporting explanations."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Dates, quantities and contextual text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels above inputs."
+      },
+      "input": {
+        "displayName": "Input",
+        "purpose": "Editable values and selected options."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Secondary actions and orders."
+      },
+      "primary": {
+        "displayName": "Primary",
+        "purpose": "Main action and total in the sheet footer."
+      }
+    },
+    "shadows": [
+      {
+        "name": "Favorite",
+        "value": "0 2px 7px #17233314",
+        "purpose": "Separate the white heart button from the product image."
+      },
+      {
+        "name": "Dialog",
+        "value": "0 20px 70px #112c3c25",
+        "purpose": "Lift the dialog above its dimmed backdrop."
+      },
+      {
+        "name": "Search focus",
+        "value": "0 0 0 2px var(--wolt)",
+        "purpose": "Mark the entire search control when focus moves inside it."
+      }
+    ],
+    "motion": [
+      {
+        "name": "Button",
+        "value": "background .17s,color .17s,transform .2s,border-color .2s",
+        "purpose": "Darken or lighten a control on hover and compress it on press."
+      },
+      {
+        "name": "Illustration",
+        "value": "transform .27s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Rotate the route object by -6deg and scale it to 1.09 on hover."
+      },
+      {
+        "name": "Product",
+        "value": "transform .32s ease-out",
+        "purpose": "Scale a hovered product to 1.055 within its crop."
+      },
+      {
+        "name": "Dialog entry",
+        "value": "up .21s cubic-bezier(.17,.8,.32,1)",
+        "purpose": "Start 14px lower at 55% opacity."
+      },
+      {
+        "name": "Reduced motion",
+        "value": "none",
+        "purpose": "Disable CSS transitions and keyframes under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "Compact shop",
+        "value": "1150px"
+      },
+      {
+        "name": "Tablet",
+        "value": "950px"
+      },
+      {
+        "name": "Single column",
+        "value": "720px"
+      },
+      {
+        "name": "Narrow banner",
+        "value": "540px"
+      },
+      {
+        "name": "Small phone",
+        "value": "390px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Advance from the configuration sheet with the total visible.",
+      "html": "<button type=\"button\" class=\"ds-button-primary\" dir=\"rtl\" lang=\"he\"><span>המשך להזמנה</span><span>₪65 כולל משלוח</span></button>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;transition:background .17s,color .17s,transform .2s,border-color .2s;} .ds-button-primary:focus-visible{outline:3px solid #0076ad;outline-offset:3px;} .ds-button-primary:active:not(:disabled){transform:scale(.98);} .ds-button-primary:disabled{opacity:.48;cursor:default;} @media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none;}} .ds-button-primary{font:750 1.07rem/1.45 'Heebo Variable',Arial,sans-serif;color:#fff;background:#0078a7;justify-content:space-between;width:100%;min-height:52px;padding:10px 19px;border-radius:14px;} .ds-button-primary:hover:not(:disabled){background:#006f9c;}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Offer a new order from the customer desk.",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\" dir=\"rtl\" lang=\"he\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"M12 5v14\"></path></svg>הזמנה חדשה</button>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;transition:background .17s,color .17s,transform .2s,border-color .2s;} .ds-button-secondary:focus-visible{outline:3px solid #0076ad;outline-offset:3px;} .ds-button-secondary:active:not(:disabled){transform:scale(.98);} .ds-button-secondary:disabled{opacity:.48;cursor:default;} @media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none;}} .ds-button-secondary{font:750 1rem/1.45 'Heebo Variable',Arial,sans-serif;color:#006d9a;background:var(--soft,#e9f7fd);min-height:46px;padding:10px 19px;border-radius:14px;} .ds-button-secondary:hover:not(:disabled){background:#d7f0fa;}"
+    },
+    {
+      "name": "Banner help",
+      "kind": "button",
+      "refersTo": "button-inverse",
+      "description": "Offer help over the dark blue area of the product scene.",
+      "html": "<div class=\"ds-banner\"><button type=\"button\" class=\"ds-button-inverse\" dir=\"rtl\" lang=\"he\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 16v-4\"></path><path d=\"M12 8h.01\"></path></svg>איך זה עובד?</button></div>",
+      "css": ".ds-button-inverse{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;transition:background .17s,color .17s,transform .2s,border-color .2s;} .ds-button-inverse:focus-visible{outline:3px solid #0076ad;outline-offset:3px;} .ds-button-inverse:active:not(:disabled){transform:scale(.98);} .ds-button-inverse:disabled{opacity:.48;cursor:default;} @media(prefers-reduced-motion:reduce){.ds-button-inverse{transition:none;}} .ds-button-inverse{font:800 1rem/1.45 'Heebo Variable',Arial,sans-serif;color:#006f9a;background:#fff;padding:12px 21px;border-radius:40px;} .ds-button-inverse:hover:not(:disabled){background:#e7f7ff;}.ds-banner{background:#00749e;text-align:right;padding:16px;}"
+    },
+    {
+      "name": "Text action",
+      "kind": "button",
+      "refersTo": "button-link",
+      "description": "Move to an alternative workflow without losing the current context.",
+      "html": "<button type=\"button\" class=\"ds-button-link\" dir=\"rtl\" lang=\"he\">בקשה אישית</button>",
+      "css": ".ds-button-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;transition:background .17s,color .17s,transform .2s,border-color .2s;} .ds-button-link:focus-visible{outline:3px solid #0076ad;outline-offset:3px;} .ds-button-link:active:not(:disabled){transform:scale(.98);} .ds-button-link:disabled{opacity:.48;cursor:default;} @media(prefers-reduced-motion:reduce){.ds-button-link{transition:none;}} .ds-button-link{font:720 1rem/1.45 'Heebo Variable',Arial,sans-serif;background:none;color:var(--blue,#007cae);text-underline-offset:4px;padding:0;} .ds-button-link:hover:not(:disabled){text-decoration:underline;}"
+    },
+    {
+      "name": "Close control",
+      "kind": "button",
+      "refersTo": "button-round",
+      "description": "Close a dialog from its left edge.",
+      "html": "<button type=\"button\" class=\"ds-button-round\" dir=\"rtl\" lang=\"he\" aria-label=\"סגירה\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"></path><path d=\"m6 6 12 12\"></path></svg></button>",
+      "css": ".ds-button-round{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;transition:background .17s,color .17s,transform .2s,border-color .2s;} .ds-button-round:focus-visible{outline:3px solid #0076ad;outline-offset:3px;} .ds-button-round:active:not(:disabled){transform:scale(.98);} .ds-button-round:disabled{opacity:.48;cursor:default;} @media(prefers-reduced-motion:reduce){.ds-button-round{transition:none;}} .ds-button-round{color:var(--ink,#202125);background:var(--gray,#f3f5f6);padding:0;width:40px;height:40px;border-radius:50%;} .ds-button-round:hover:not(:disabled){background:#e4ebee;}"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Label an optional instruction to the printer.",
+      "html": "<label class=\"ds-field\" dir=\"rtl\" lang=\"he\">הערה למדפיס (רשות)<input type=\"text\" maxlength=\"400\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:7px;text-align:right;font:700 1rem/1.45 'Heebo Variable',Arial,sans-serif;color:var(--ink,#202125);}.ds-field input{min-width:0;padding:11px 14px;border:1px solid #cbd1d5;border-radius:12px;font:480 1rem/1.45 'Heebo Variable',Arial,sans-serif;background:white;color:var(--ink,#202125);caret-color:var(--blue,#007cae);}.ds-field input:focus-visible{outline:3px solid #0076ad;outline-offset:3px;}"
+    },
+    {
+      "name": "Model search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Search the product shelf by name.",
+      "html": "<label class=\"ds-search\" dir=\"rtl\" lang=\"he\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m21 21-4.34-4.34\"></path><circle cx=\"11\" cy=\"11\" r=\"8\"></circle></svg><input aria-label=\"חיפוש דגמים להדפסה\" type=\"search\" placeholder=\"חיפוש דגמים להדפסה\"></label>",
+      "css": ".ds-search{display:flex;align-items:center;gap:10px;color:#525960;background:#f2f3f5;border-radius:45px;padding:0 18px;}.ds-search input{flex:1;min-width:0;height:46px;background:none;border:0;padding:0;font:480 1rem/1.45 'Heebo Variable',Arial,sans-serif;color:#525960;caret-color:var(--blue,#007cae);}.ds-search input::placeholder{color:#666e75;}.ds-search input:focus-visible{outline:0;}.ds-search:focus-within{box-shadow:0 0 0 2px var(--wolt,#009bda);}"
+    },
+    {
+      "name": "Work tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Distinguish active work from history and settlement.",
+      "html": "<nav dir=\"rtl\" lang=\"he\" class=\"ds-tabs\"><button type=\"button\" aria-current=\"page\">עבודות פעילות</button><button type=\"button\">היסטוריה</button><button type=\"button\">התחשבנות</button></nav>",
+      "css": ".ds-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;transition:background .17s,color .17s,transform .2s,border-color .2s;} .ds-tabs button:focus-visible{outline:3px solid #0076ad;outline-offset:3px;} .ds-tabs button:active:not(:disabled){transform:scale(.98);} .ds-tabs button:disabled{opacity:.48;cursor:default;} @media(prefers-reduced-motion:reduce){.ds-tabs button{transition:none;}} .ds-tabs{display:flex;gap:25px;overflow:auto;background:white;border-bottom:1px solid var(--line,#e5e8eb);}.ds-tabs button{font:680 1rem/1.45 'Heebo Variable',Arial,sans-serif;background:none;color:var(--ink,#202125);padding:10px 0;white-space:nowrap;border-bottom:3px solid transparent;border-radius:0;}.ds-tabs button[aria-current]{color:var(--blue,#007cae);border-color:var(--wolt,#009bda);}.ds-tabs button:focus-visible{outline-offset:-3px;}"
+    },
+    {
+      "name": "Model prompt",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Fill in a sample model description.",
+      "html": "<button type=\"button\" class=\"ds-chip\" dir=\"rtl\" lang=\"he\">אגרטל ספירלה</button>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;transition:background .17s,color .17s,transform .2s,border-color .2s;} .ds-chip:focus-visible{outline:3px solid #0076ad;outline-offset:3px;} .ds-chip:active:not(:disabled){transform:scale(.98);} .ds-chip:disabled{opacity:.48;cursor:default;} @media(prefers-reduced-motion:reduce){.ds-chip{transition:none;}} .ds-chip{font:680 .93rem/1.45 'Heebo Variable',Arial,sans-serif;padding:8px 13px;border-radius:22px;background:var(--gray,#f3f5f6);color:var(--ink,#202125);} .ds-chip:hover:not(:disabled){background:var(--soft,#e9f7fd);}"
+    },
+    {
+      "name": "Printer availability",
+      "kind": "card",
+      "refersTo": "match",
+      "description": "Keep the proposed machine and estimated wait next to the settings.",
+      "html": "<div dir=\"rtl\" lang=\"he\" class=\"ds-match\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"></path><path d=\"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6\"></path><rect x=\"6\" y=\"14\" width=\"12\" height=\"8\" rx=\"1\"></rect></svg><b>7 מדפסות מתאימות באזור</b></div><p><bdi>Prusa MINI+</bdi> · פלורנטין</p><small>זמן משוער כולל תור ומשלוח · 4 שע׳ 57 דק׳</small></div>",
+      "css": ".ds-match{border-radius:14px;background:var(--soft,#e9f7fd);color:#006d9a;padding:17px;text-align:right;font:450 1rem/1.45 'Heebo Variable',Arial,sans-serif;}.ds-match>div{display:flex;align-items:center;gap:9px;font-weight:750;}.ds-match b{font-weight:750;}.ds-match p,.ds-match small{margin:0;color:#215a73;}.ds-match small{display:block;font-size:.89rem;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Local Print Shop",
+    "overview": "A customer should be able to recognize the same object on the shelf, in the model viewer and on an order. The object carries the color. A white canvas, heavy Hebrew titles and blue controls keep the next step clear.\n\nThe shop shows how a print catches the light. The workbench shows what it takes to make it. Keep the model, its dimensions and the estimate close together so a change of material or scale is easy to check.",
+    "keyCharacteristics": [
+      "Right-to-left reading order with explicit direction for measurements and prices.",
+      "Bright, textured prints on softly lit backgrounds.",
+      "Blue actions, dark headings and muted explanations.",
+      "Compact order rows with visible status and a separate total."
+    ],
+    "rules": [
+      {
+        "name": "The Selection Rule",
+        "body": "Give a selected filament a check mark, a ring and a readable color name. A hue alone cannot tell the customer which material will arrive.",
+        "section": "colors"
+      },
+      {
+        "name": "The Measurement Rule",
+        "body": "Keep dimensions and their unit together in a left-to-right run. Use tabular figures in the quote, isolate filenames and let long names wrap.",
+        "section": "typography"
+      },
+      {
+        "name": "The Overlay Rule",
+        "body": "Use a small shadow for the favorite control over imagery and a wider shadow with a dim backdrop for a modal. Keep the surrounding list flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the chosen color, dimensions and price visible when reviewing a print.",
+      "Do point forward arrows left and back arrows right in the Hebrew interface.",
+      "Do keep the independent demo label legible alongside the Wolt mark."
+    ],
+    "donts": [
+      "Don't rely on color alone to communicate selection or order status.",
+      "Don't bury the final price inside the scrollable body of the configuration sheet.",
+      "Don't add shadows around every product or order row."
+    ]
+  }
+}

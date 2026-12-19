@@ -218,7 +218,7 @@ function App() {
             <Layers size={18} /> Layer · הדגמת קונספט עצמאית ל־Wolt
           </button>
           <button onClick={() => open("roles")}>החלפת תפקיד</button>
-          <button onClick={() => navigate("maker", "join")}>
+          <button onClick={() => navigate("maker", "desk", "join")}>
             הצטרפות כמדפיסים
           </button>
           <a href="./guide.html" target="_blank">
@@ -469,7 +469,11 @@ function Storefront({ open, search, data, act, favOnly, setFavOnly }) {
                 onClick={() =>
                   rail.current.scrollBy({
                     left: (i ? -1 : 1) * rail.current.clientWidth * 0.73,
-                    behavior: "smooth",
+                    behavior: window.matchMedia(
+                      "(prefers-reduced-motion: reduce)",
+                    ).matches
+                      ? "instant"
+                      : "smooth",
                   })
                 }
               >
