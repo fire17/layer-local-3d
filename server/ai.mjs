@@ -10,12 +10,23 @@ const types = [
 const limit = (x, a, b, f) => (Number.isInteger(x) && x >= a && x <= b ? x : f);
 export async function generate(text, local = true) {
   const h = text.match(/(?:גובה|height|גבוה)\D{0,6}(\d{1,3})\s*(ס.?מ|cm)?/i);
+  const w = text.match(
+    /(?:רוחב|קוטר|diameter|width)\D{0,6}(\d{1,3})\s*(ס.?מ|cm)?/i,
+  );
   const ribs = text.match(/(\d{1,2})\s*(?:צלעות|חריצים|ribs)/i);
   const j = types.findIndex((r) => r.test(text));
   if (![0, 1, 4, 5].includes(j)) return { id: null, source: "rules" };
-  const known = Object.keys(colors).find(
-    (key) => text.includes(colors[key][0]) || text.toLowerCase().includes(key),
-  );
+  const aliases = [
+    [/סגול|לבנדר|purple|lavender/i, "lilac"],
+    [/טורקיז|ירוק|turquoise|green/i, "mint"],
+    [/תכלת|כחול בהיר/i, "blue"],
+  ];
+  const known =
+    aliases.find(([pattern]) => pattern.test(text))?.[1] ||
+    Object.keys(colors).find(
+      (key) =>
+        text.includes(colors[key][0]) || text.toLowerCase().includes(key),
+    );
   let ai = null;
   if (local)
     try {
@@ -52,7 +63,7 @@ export async function generate(text, local = true) {
       });
       if (res.ok) ai = JSON.parse((await res.json()).message.content);
     } catch {}
-  const id = [0, 1, 4, 5].includes(j) ? j : null;
+  const id = j;
   const a = ai;
   return {
     id,
@@ -66,14 +77,7 @@ export async function generate(text, local = true) {
       195,
       id === 4 ? 85 : 125,
     ),
-    width: limit(
-      text.match(/(?:רוחב|width)\D{0,6}(\d{2,3})/i)
-        ? Number(RegExp.$1)
-        : a?.width,
-      38,
-      125,
-      72,
-    ),
+    width: limit(w ? +w[1] * (w[2] ? 10 : 1) : a?.width, 38, 125, 72),
     ribs: limit(ribs ? +ribs[1] : a?.ribs, 6, 32, 18),
   };
 }

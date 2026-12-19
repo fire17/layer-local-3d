@@ -207,3 +207,9 @@ test("offline Hebrew template supports dimensions, never invents unsupported obj
   assert.equal(r.color, "orange");
   assert.equal((await generate("כיסא", false)).id, null);
 });
+test("explicit width and color synonyms override defaults", async () => {
+  const r = await generate("אגרטל סגול בגובה 115 מ״מ וברוחב 8 ס״מ", false);
+  assert.equal(r.color, "lilac");
+  assert.equal(r.height, 115);
+  assert.equal(r.width, 80);
+});
